@@ -1,17 +1,16 @@
 {
   "name": "agencia-zeroum-digital",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "private": true,
   "type": "module",
   "scripts": {
-    "dev": "vite",
-    "build": "vite build",
-    "preview": "vite preview"
+    "dev": "npm run build && node --watch server.mjs",
+    "build": "node scripts/build.mjs",
+    "start": "node server.mjs",
+    "preview": "node server.mjs",
+    "test": "node --test tests/*.test.mjs"
   },
   "engines": {
     "node": "24.x"
-  },
-  "devDependencies": {
-    "vite": "^7.0.0"
   }
 }

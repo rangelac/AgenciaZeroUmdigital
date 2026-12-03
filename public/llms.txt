@@ -1,0 +1,26 @@
+# ZeroUm Digital
+
+> Agência de marketing digital em Rio Branco, Acre, com atuação desde 2016. Serviços, contato e condições comerciais oficiais.
+
+Base URL: https://agenciazeroumdigital.com.br/
+
+Informações públicas. Preços “a partir de” e prazos dependem do escopo. Não presumir resultados, disponibilidade, contratação ou pagamentos a partir destas páginas.
+
+## Agência
+
+- [Resumo da agência](index.md): identificação, serviços, preços e contato.
+- [Sobre](sobre/index.md): trajetória e responsável.
+- [Contato](contato/index.md): endereço, horários, telefone e e-mail.
+- [Termos de uso](termos/index.md): uso do site e condições de apresentação das ofertas.
+- [Privacidade](privacidade/index.md): formulário, Analytics e serviços externos.
+
+## Serviços
+
+- [Gestão de redes sociais](servicos/gestao-de-redes-sociais-rio-branco/index.md): Planejamento, conteúdo e design; escopo e valor sob consulta.
+- [Tráfego pago](servicos/trafego-pago-rio-branco/index.md): Anúncios e gestão de campanhas; verba de mídia e gestão são alinhadas separadamente.
+- [Criação de sites](servicos/criacao-de-sites-rio-branco/index.md): Landing page a partir de R$ 540/ano, página única, até cinco seções e botão para WhatsApp ou grupo. Prazo de 24 a 48 horas mediante avaliação; materiais, início do prazo, domínio, hospedagem e renovação definidos na proposta.
+- [Produção audiovisual](servicos/producao-audiovisual-rio-branco/index.md): Captação e edição de vídeos; formatos, gravações, entregas e investimento sob consulta.
+- [Filmagem com drone](servicos/filmagem-drone-rio-branco/index.md): Captação por R$ 400 no perímetro urbano de Rio Branco. Zona rural e outras cidades sob consulta. Duração, edição, viabilidade e entrega alinhadas na proposta.
+- [Cobertura de eventos](servicos/cobertura-eventos-rio-branco/index.md): Fotos e vídeos; orçamento conforme local, data, duração, equipe e entregas.
+- [Cortes de podcast](servicos/cortes-de-podcast/index.md): A partir de R$ 200 por vídeo de origem de 60 minutos: 20 a 40 cortes com transcrição. Seleção, formatos, legendas e prazo alinhados na contratação; gravação pode ser orçada separadamente.
+- [Sistemas e automações](servicos/sistemas-automacoes-acre/index.md): Sistemas personalizados, integrações e automações sob avaliação, orçamento e cronograma próprios.

@@ -1,0 +1,71 @@
+{
+  "name": "ZeroUm Digital",
+  "url": "https://agenciazeroumdigital.com.br/",
+  "description": "Agência de marketing digital de Rio Branco, Acre, com atuação desde 2016.",
+  "responsible": "José Rangel",
+  "cnpj": "14.656.667/0001-51",
+  "email": "contato@agenciazeroumdigital.com.br",
+  "telephone": "+5568999888883",
+  "whatsapp": "https://wa.me/5568999888883",
+  "address": "Rua Valdomiro Lopes, 750, Conquista, CEP 69918-764, Rio Branco — Acre, Brasil",
+  "hours": {
+    "timezone": "America/Rio_Branco",
+    "weekdays": "Segunda a sexta: 08:00–17:00",
+    "saturday": "Sábado: 08:00–12:00"
+  },
+  "social": [
+    "https://www.instagram.com/zeroumagencia/",
+    "https://www.facebook.com/zeroumagencia.ac/",
+    "https://www.facebook.com/Zeroumdigital1/"
+  ],
+  "services": [
+    {
+      "id": "gestao-de-redes-sociais-rio-branco",
+      "name": "Gestão de redes sociais",
+      "description": "Planejamento, conteúdo e design; escopo e valor sob consulta.",
+      "url": "https://agenciazeroumdigital.com.br/servicos/gestao-de-redes-sociais-rio-branco/"
+    },
+    {
+      "id": "trafego-pago-rio-branco",
+      "name": "Tráfego pago",
+      "description": "Anúncios e gestão de campanhas; verba de mídia e gestão são alinhadas separadamente.",
+      "url": "https://agenciazeroumdigital.com.br/servicos/trafego-pago-rio-branco/"
+    },
+    {
+      "id": "criacao-de-sites-rio-branco",
+      "name": "Criação de sites",
+      "description": "Landing page a partir de R$ 540/ano, página única, até cinco seções e botão para WhatsApp ou grupo. Prazo de 24 a 48 horas mediante avaliação; materiais, início do prazo, domínio, hospedagem e renovação definidos na proposta.",
+      "url": "https://agenciazeroumdigital.com.br/servicos/criacao-de-sites-rio-branco/"
+    },
+    {
+      "id": "producao-audiovisual-rio-branco",
+      "name": "Produção audiovisual",
+      "description": "Captação e edição de vídeos; formatos, gravações, entregas e investimento sob consulta.",
+      "url": "https://agenciazeroumdigital.com.br/servicos/producao-audiovisual-rio-branco/"
+    },
+    {
+      "id": "filmagem-drone-rio-branco",
+      "name": "Filmagem com drone",
+      "description": "Captação por R$ 400 no perímetro urbano de Rio Branco. Zona rural e outras cidades sob consulta. Duração, edição, viabilidade e entrega alinhadas na proposta.",
+      "url": "https://agenciazeroumdigital.com.br/servicos/filmagem-drone-rio-branco/"
+    },
+    {
+      "id": "cobertura-eventos-rio-branco",
+      "name": "Cobertura de eventos",
+      "description": "Fotos e vídeos; orçamento conforme local, data, duração, equipe e entregas.",
+      "url": "https://agenciazeroumdigital.com.br/servicos/cobertura-eventos-rio-branco/"
+    },
+    {
+      "id": "cortes-de-podcast",
+      "name": "Cortes de podcast",
+      "description": "A partir de R$ 200 por vídeo de origem de 60 minutos: 20 a 40 cortes com transcrição. Seleção, formatos, legendas e prazo alinhados na contratação; gravação pode ser orçada separadamente.",
+      "url": "https://agenciazeroumdigital.com.br/servicos/cortes-de-podcast/"
+    },
+    {
+      "id": "sistemas-automacoes-acre",
+      "name": "Sistemas e automações",
+      "description": "Sistemas personalizados, integrações e automações sob avaliação, orçamento e cronograma próprios.",
+      "url": "https://agenciazeroumdigital.com.br/servicos/sistemas-automacoes-acre/"
+    }
+  ]
+}
